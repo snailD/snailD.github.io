@@ -91,6 +91,11 @@
   ],
   "invitedTalks": [
     {
+      "image": "assets/talks/p05.png",
+      "topic": "Research on Affective Human-AI Interaction",
+      "time": "Faculty of Design, University of Macau @Zhuhai 2026.11"
+    },
+    {
       "image": "assets/talks/p04.png",
       "topic": "Research on Human-Intelligence Interaction Design in Smart Spaces",
       "time": "HHME @Changsha 2026.08"
