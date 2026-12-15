@@ -516,7 +516,7 @@ const publications = [
   {
     year: "2021",
     venue: "ACII",
-    tag: "Affective Computing",
+    tag: ["Affective Computing","VR"],
     image: "assets/publication-thumbnails/p43.jpg",
     title: "Gesture based fear recognition using non-performance dataset from VR horror games",
     authors: "Xinyi Fu, Cheng Xue, Qiuyi Yin, Yu Jiang, Ye Li, Yichen Cai and Weilin Sun",
