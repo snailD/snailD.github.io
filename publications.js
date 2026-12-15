@@ -166,7 +166,7 @@ const publications = [
   {
     year: "2026",
     venue: "IEEE TCSS",
-    tag: "VR",
+    tag: ["VR","Cultural Heritage"],
     image: "assets/publication-thumbnails/p08.jpg",
     title: "LandScope: Embodied Interaction and Situational Experience of Chinese Landscape Painting in VR-Based System",
     authors: "Yihui Cai, Yuewen Zhang, Shuzi Yin, Nan Luo, Yinghe Xiao, Xinyi Fu*, and Haipeng Mi*",
