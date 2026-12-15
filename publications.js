@@ -626,7 +626,7 @@ const publications = [
   {
     year: "2017",
     venue: "J Raman Spectrosc",
-    tag: "Heritage Science",
+    tag: "Cultural Heritage",
     image: "assets/publication-thumbnails/p54.jpg",
     title: "Analysis of the pigments for smoked mural by confocal micro-Raman spectroscopy",
     authors: "Yan Li, Fengping Wang, Xinyi Fu, Zhijun Sun and Yingqing Xu*",
