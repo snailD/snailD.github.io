@@ -366,7 +366,7 @@ const publications = [
   {
     year: "2024",
     venue: "CHI EA'24",
-    tag: "Evaluation",
+    tag: ["Evaluation","Smart Home"],
     image: "assets/publication-thumbnails/p28.jpg",
     title: "A Case Study Exploring the Applicability of Heuristic Evaluation in Smart Home Systems",
     authors: "Mengyu Chen, Shuang He, and Xinyi Fu*",
