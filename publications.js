@@ -86,7 +86,7 @@ const publications = [
 {
     year: "2026",
     venue: "DIS'26",
-    tag: "VR",
+    tag: ["VR","Affective Computing"],
     image: "assets/publications/p55.jpg",
     title: "Wolfborn: Silent Emotional Catharsis and Empathy via Pseudo-Vocalized Embodiment",
     authors: "Xingyu Zhou, He Zhang, Yu Han, Haichen Gao, Xinyi Fu, Shengdong Zhao",
