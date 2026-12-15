@@ -486,7 +486,7 @@ const publications = [
   {
     year: "2024",
     venue: "Chinese CHI'22",
-    tag: "Affective System",
+    tag: ["Affective Computing","Cockpits"],
     image: "assets/publication-thumbnails/p40.jpg",
     title: "User-friendly interactive affective system to leverage aggressive driving behavior",
     authors: "Keqi Chen, Xinyi Fu*, and Chris Speed",
