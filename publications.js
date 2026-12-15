@@ -196,7 +196,7 @@ const publications = [
   {
     year: "2025",
     venue: "MRAC'25",
-    tag: "Affective Computing",
+    tag: ["Affective Computing","LLM"],
     image: "assets/publication-thumbnails/p11.jpg",
     title: "Zero-shot Emotion Annotation in Facial Images Using Large Multimodal Models",
     authors: "He Zhang and Xinyi Fu*",
