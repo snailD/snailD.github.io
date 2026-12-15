@@ -436,7 +436,7 @@ const publications = [
   {
     year: "2023",
     venue: "IJHCI",
-    tag: "Cultural Heritage",
+    tag: ["Cultural Heritage","VR"],
     image: "assets/publication-thumbnails/p35.jpg",
     title: "Restoring Dunhuang Murals: Crafting Cultural Heritage Preservation Knowledge into Immersive Virtual Reality Experience Design",
     authors: "Tongxin Sun, Tongtong Jin, Yuru Huang, Meng Li, Yun Wang, Zhe Jia & Xinyi Fu*",
