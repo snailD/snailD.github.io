@@ -476,7 +476,7 @@ const publications = [
   {
     year: "2024",
     venue: "Chinese CHI'22",
-    tag: "Accessibility",
+    tag: ["Accessibility","Affective Computing"],
     image: "assets/publication-thumbnails/p39.jpg",
     title: "EmoSparkle: Tangible Prototype to Convey Visual Expressions for Visually Impaired Individuals in Real-time Conversations",
     authors: "Zhe Sun, Robin Ananda, and Xinyi Fu*",
