@@ -396,7 +396,7 @@ const publications = [
   {
     year: "2024",
     venue: "CHCHI'23",
-    tag: "Metaverse",
+    tag: ["Metaverse","Smart Home"],
     image: "assets/publication-thumbnails/p31.jpg",
     title: "Meta-Home: Smart Home Digital Twin Design from the Perspective of Smart metaverse",
     authors: "Cheng Xue, Yingting Gao, Ananda Robin, Jiachen Du, Qianyao Xu, and Xinyi Fu*",
