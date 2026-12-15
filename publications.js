@@ -236,7 +236,7 @@ const publications = [
   {
     year: "2026",
     venue: "UbiComp'25",
-    tag: "Older Adults",
+    tag: ["Older Adults","Affective Computing"],
     image: "assets/publication-thumbnails/p15.jpg",
     title: "Emotional Support Originating from Dialogue: Empowering Older Adults' Self-Tracking of Sleep-Related Daytime Factors",
     authors: "Jiachen Du, Xinkai Zou, Liwen He, Shuzi Yin, Bingjie Gao, Wenjing Deng, Xinyi Fu, and Haipeng Mi*",
