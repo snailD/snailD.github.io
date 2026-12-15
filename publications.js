@@ -376,7 +376,7 @@ const publications = [
   {
     year: "2024",
     venue: "IEEE VR",
-    tag: "VR Dataset",
+    tag: ["Affective Computing","Dataset"],
     image: "assets/publication-thumbnails/p29.jpg",
     title: "VRMN-bD: A Multi-modal Natural Behavior Dataset of Immersive Human Fear Responses in VR Stand-up Interactive Games",
     authors: "He Zhang, Xinyang Li, Yuanxi Sun, Xinyi Fu*, Christine Qiu, and John M. Carroll",
