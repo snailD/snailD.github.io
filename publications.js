@@ -336,7 +336,7 @@ const publications = [
   {
     year: "2024",
     venue: "IEEE ToG",
-    tag: "VR",
+    tag: ["VR","Affective Computing"],
     image: "assets/publication-thumbnails/p25.jpg",
     title: "Understanding Fear Responses and Coping Mechanisms in VR Horror Gaming",
     authors: "He Zhang, Xinyang Li, Xinyi Fu*, Christine Qiu, Jiyuan Zhang, and John M. Carroll",
