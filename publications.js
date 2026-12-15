@@ -76,7 +76,7 @@ const publications = [
   {
     year: "2026",
     venue: "Interacting with Computers",
-    tag: "Affective",
+    tag: ["Affective System","HCI"],
     image: "assets/publications/p56.jpg",
     title: "Embedding activity theory in user-centred design for emotion-aware interactive systems",
     authors: "Le Fang, Jiajuan Li, Cong Fang, Yujie Zhu, Shuting Jin, Xingtong Chen, Xinyi Fu, Yingqing Xu, Stephen Jia Wang",
