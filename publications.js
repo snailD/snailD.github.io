@@ -186,7 +186,7 @@ const publications = [
   {
     year: "2026",
     venue: "IUI'26",
-    tag: "AIoT",
+    tag: ["AIoT","Smart Home"],
     image: "assets/publication-thumbnails/p10.jpg",
     title: "AIoT Smart Home Automation Architecture: Autonomous Decision-Making Powered by Multimodal Large Language Models (MLLMs)",
     authors: "He Zhang, Yuewen Zhang, Bochen Li, Wen Chen, Yueyan Liu, Qianyao Xu, and Xinyi Fu*",
