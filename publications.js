@@ -43,6 +43,13 @@ function tagStyle(tag) {
   const matched = tagColors.find(([key]) => tag.toLowerCase().includes(key.toLowerCase()));
   return colorStyle(matched ? [matched[1], matched[2]] : ["#F1F3F5", "#495057"]);
 }
+function renderPaperTags(value) {
+  const names = Array.isArray(value) ? value : [value];
+  return [...new Set(names.filter(name => typeof name === "string" && name.trim()))]
+    .map(name => `<span class="tag" ${tagStyle(name)}>${publicationTitleAttribute(name)}</span>`)
+    .join("");
+}
+
 function yearStyle(year) {
   return colorStyle(yearColors[year] || ["#F1F3F5", "#495057"]);
 }
@@ -655,7 +662,7 @@ function renderPublications() {
           <p class="paper-links">
             <span class="venue">${paper.venue}</span>
             <span class="year-tag" ${yearStyle(paper.year)}>${paper.year}</span>
-            <span class="tag" ${tagStyle(paper.tag)}>${paper.tag}</span>
+            ${renderPaperTags(paper.tag)}
           </p>
         </div>
       </article>
