@@ -116,7 +116,7 @@ const publications = [
   {
     year: "2026",
     venue: "CHI'26",
-    tag: "VR",
+    tag: ["VR","Affective Computing"],
     image: "assets/publication-thumbnails/p03.jpg",
     title: "VR Calm Plus: Coupling a Squeezable Tangible Interaction with Immersive VR for Stress Regulation",
     authors: "He Zhang, Xinyang Li, Xingyu Zhou, and Xinyi Fu*",
