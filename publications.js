@@ -566,7 +566,7 @@ const publications = [
   {
     year: "2020",
     venue: "装饰",
-    tag: "Design",
+    tag: "Design Innovation",
     image: "assets/publication-thumbnails/p48.jpg",
     title: "信息时代背景下的新兴大众化设计",
     authors: "郝强, 付心仪*, 徐迎庆",
