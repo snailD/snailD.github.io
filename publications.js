@@ -526,7 +526,7 @@ const publications = [
   {
     year: "2021",
     venue: "MobileHCI'21",
-    tag: "VR Shopping",
+    tag: ["VR","HCI"],
     image: "assets/publication-thumbnails/p44.jpg",
     title: "Mobile Screen-based User Interface Design Guideline for Panoramic VR in Shopping Scene",
     authors: "Xinyi Wang, Cheng Xue, Tongxin Sun, Jingyi Liu, and Xinyi Fu*",
