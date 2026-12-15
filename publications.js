@@ -146,7 +146,7 @@ const publications = [
   {
     year: "2026",
     venue: "CHI EA'26",
-    tag: "Context",
+    tag: ["HCI","Personal Informatics"],
     image: "assets/publication-thumbnails/p06.jpg",
     title: "Kairotask: Probing the Bridge Between Vague Intents and Spatiotemporal Contexts",
     authors: "Jiachen Du, Yuanhao Zhang, Hengyu Jin, Xinkai Zou, Junwei Zhu, and Xinyi Fu*",
