@@ -136,7 +136,7 @@ const publications = [
   {
     year: "2026",
     venue: "CHI'26",
-    tag: "VR",
+    tag: ["VR","Smart Home"],
     image: "assets/publication-thumbnails/p05.jpg",
     title: "Roomify: Spatially-Grounded Style Transformation for Immersive Virtual Environments",
     authors: "Xueyang Wang, Qinxuan Cen, Weitao Bi, Yunxiang Ma, Xin Yi*, Robert Xiao, Xinyi Fu, and Hewu Li",
