@@ -316,7 +316,7 @@ const publications = [
   {
     year: "2025",
     venue: "CHI EA'25",
-    tag: "AI Cooking",
+    tag: "Smart Home",
     image: "assets/publication-thumbnails/p23.jpg",
     title: "BakeEase: Redefining Baking Experiences with AI-Powered Multimodal Systems",
     authors: "Shuang He, Da Gao, Xingyu Zhou, Haoyu Dai, Shengyi Wang, Yingqing Xu, and Xinyi Fu*",
