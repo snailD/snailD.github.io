@@ -576,7 +576,7 @@ const publications = [
   {
     year: "2020",
     venue: "CHI'20",
-    tag: "VR Heritage",
+    tag: ["VR","Cultural Heritage"],
     image: "assets/publication-thumbnails/p49.jpg",
     title: "RestoreVR: Generating Embodied Knowledge and Situated Experience of Dunhuang Mural Conservation via Interactive Virtual Reality",
     authors: "Xinyi Fu, Yaxin Zhu, Zhijing Xiao, Yingqing Xu, and Xiaojuan Ma*",
