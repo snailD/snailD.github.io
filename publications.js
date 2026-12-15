@@ -406,7 +406,7 @@ const publications = [
   {
     year: "2024",
     venue: "CHCHI'23",
-    tag: "VR",
+    tag: ["VR","Affective Computing"],
     image: "assets/publication-thumbnails/p32.jpg",
     title: "Decoding Fear: Exploring User Experiences in Virtual Reality Horror Games",
     authors: "He Zhang, Xinyang Li, Christine Qiu, and Xinyi Fu*",
