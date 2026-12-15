@@ -426,7 +426,7 @@ const publications = [
   {
     year: "2024",
     venue: "Springer AI",
-    tag: "AI Space",
+    tag: ["AI Space","Smart Home"],
     image: "assets/publication-thumbnails/p34.jpg",
     title: "Space Brain: An AI Autonomous Spatial Decision System",
     authors: "Jiachen Du, Boyang Jia, and Xinyi Fu*",
