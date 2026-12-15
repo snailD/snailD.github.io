@@ -286,7 +286,7 @@ const publications = [
   {
     year: "2025",
     venue: "ICLR Workshop",
-    tag: "Human-AI",
+    tag: "LLM",
     image: "assets/publication-thumbnails/p20.jpg",
     title: "Augmenting Image Annotation: A Human–LMM Collaborative Framework for Efficient Object Selection and Label Generation",
     authors: "He Zhang, Xinyi Fu*, and John Millar Carroll",
