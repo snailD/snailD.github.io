@@ -256,7 +256,7 @@ const publications = [
   {
     year: "2025",
     venue: "CSCW Companion",
-    tag: "Voice AI",
+    tag: ["Affective Computing","Personal Informatics"],
     image: "assets/publication-thumbnails/p17.jpg",
     title: "The Social Dynamics of Voice Cloning: Trust, Privacy, and Ethical Tensions When Sharing Your AI Voice Replica",
     authors: "Jiachen Du, Hanyu Huang, Xinkai Zou, Shuzi Yin, Bingjie Gao, and Xinyi Fu*",
