@@ -73,7 +73,17 @@ function publicationTitleAttribute(title) {
 }
 
 const publications = [
-  {
+{
+    year: "2026",
+    venue: "UIST'26",
+    tag: ["VR","Smart Home"],
+    image: "assets/publications/p57.jpg",
+    title: "Demonstrating Roomify: Spatially-Grounded Style Transformation for Immersive Virtual Environments",
+    authors: "Xueyang Wang, Qinxuan Cen, Weitao Bi, Yunxiang Ma, Xin Yi, Robert Xiao, Xinyi Fu, Hewu Li",
+    meta: "Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology.",
+    doi: "https://doi.org/10.1145/3830397.3842470"
+  },
+{
     year: "2026",
     venue: "Interacting with Computers",
     tag: ["Affective System","HCI"],
