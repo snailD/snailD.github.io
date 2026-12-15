@@ -226,7 +226,7 @@ const publications = [
   {
     year: "2025",
     venue: "ISMAR Adjunct",
-    tag: "VR",
+    tag: ["VR","Affective Computing"],
     image: "assets/publication-thumbnails/p14.jpg",
     title: "VR Calm+: Furry Stress Ball as a Haptic Modality for Relaxation in Virtual Reality",
     authors: "He Zhang, Xinyang Li, Xingyu Zhou and Xinyi Fu*",
