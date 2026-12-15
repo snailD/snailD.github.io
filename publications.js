@@ -156,7 +156,7 @@ const publications = [
   {
     year: "2026",
     venue: "CHI EA'26",
-    tag: "Smart Home",
+    tag: ["Smart Home","HCI"],
     image: "assets/publication-thumbnails/p07.jpg",
     title: "Designing with Tensions: Reframing Smart Home Ecosystem UX through In-the-Wild Evidence",
     authors: "Shuang He, Yueyan Liu, Zixuan Wang, Xiao Xue, Xu Zhang, Lei Shi, and Xinyi Fu*",
