@@ -616,7 +616,7 @@ const publications = [
   {
     year: "2017",
     venue: "ISPRS",
-    tag: "Mural Restoration",
+    tag: "Cultural Heritage",
     image: "assets/publication-thumbnails/p53.jpg",
     title: "Line-drawing Enhanced Interactive Mural Restoration for Dunhuang Mogao Grottoes",
     authors: "Xinyi Fu, Yi Han, Zhijun Sun, Xiaojuan Ma and Yingqing Xu*",
