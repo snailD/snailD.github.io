@@ -75,6 +75,16 @@ function publicationTitleAttribute(title) {
 const publications = [
 {
     year: "2026",
+    venue: "2026 IEEE Conference on Games (CoG)",
+    tag: ["Older Adults","HCI"],
+    image: "assets/publications/p58.jpg",
+    title: "Cultivating Connections: A Tangible Tabletop Game for Older Adults' Social Engagement",
+    authors: "Yirui Zuo, Yaxin Zhu, Wen Chen, Ziqiang Yan, Jiachen Du, Longtao Gai, Xinyi Fu",
+    meta: "2026 IEEE Conference on Games (CoG), pp. 1-8.",
+    doi: "https://doi.org/10.1109/CoG67430.2026.11778887"
+  },
+{
+    year: "2026",
     venue: "UIST'26",
     tag: ["VR","Smart Home"],
     image: "assets/publications/p57.jpg",
