@@ -586,7 +586,7 @@ const publications = [
   {
     year: "2020",
     venue: "DSA",
-    tag: "Collaboration",
+    tag: "HCI",
     image: "assets/publication-thumbnails/p50.jpg",
     title: "coisTable: An Individual-and-Spatial-Aware Tabletop System for Co-located Collaboration",
     authors: "Zanzhen Huang, Yaxin Zhu, Xiaofei Mao, Tianxin Su, Xinyi Fu and Guangzheng Fei*",
