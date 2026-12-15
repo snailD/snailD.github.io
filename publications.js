@@ -176,7 +176,7 @@ const publications = [
   {
     year: "2026",
     venue: "HRI'26",
-    tag: "HRI",
+    tag: ["HRI","Affective Computing"],
     image: "assets/publication-thumbnails/p09.jpg",
     title: "POIROT: Investigating Direct Tangible vs. Digitally Mediated Interaction and Attitude Moderation in Multi-party Murder Mystery Games",
     authors: "Wen Chen, Rongxi Chen, Shankai Chen, Huiyang Gong, Minghui Guo, Yingri Xu, Xintong Wu, and Xinyi Fu*",
