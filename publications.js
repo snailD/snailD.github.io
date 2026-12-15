@@ -206,7 +206,7 @@ const publications = [
   {
     year: "2025",
     venue: "IEEE TCSS",
-    tag: "Digital Heritage",
+    tag: "Cultural Heritage",
     image: "assets/publication-thumbnails/p12.jpg",
     title: "Emerging Computing Technology for Digital Culture Heritage Preservation and Inheritance: A Literature Review",
     authors: "Xinyi Fu#, Meng Li#, Xiaomeng Li, Wen Chen, Lening Yu, Zixin Chen, Shuting Wen, Yilin Li, Jiachen Du, Yun Wang*, Yingqing Xu*, and Yunbing Chen*",
