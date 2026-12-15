@@ -386,7 +386,7 @@ const publications = [
   {
     year: "2024",
     venue: "Frontiers",
-    tag: "Health",
+    tag: ["Health","Wellbeing"],
     image: "assets/publication-thumbnails/p30.jpg",
     title: "Editorial: Body-centric computing for health and wellbeing",
     authors: "Zhuying Li, Xipei Ren, Chengyu Liu, Ding Ding, and Xinyi Fu",
