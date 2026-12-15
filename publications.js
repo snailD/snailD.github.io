@@ -306,7 +306,7 @@ const publications = [
   {
     year: "2025",
     venue: "CHI EA'25",
-    tag: "Smart Ecosystem",
+    tag: ["Smart Home","Qualitative"],
     image: "assets/publication-thumbnails/p22.jpg",
     title: "When My Car Whispers Secrets to My Home: Envisioning the Opportunities and Challenges of Human-Vehicle-Home Integrated Ecosystems through Probes",
     authors: "Xiao Xue, Shuang He, Keqi Chen, Ruoxin Qiao, Weitai Xu, Enyang Wang, Yaxuan Zhao, and Xinyi Fu*",
