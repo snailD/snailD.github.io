@@ -246,7 +246,7 @@ const publications = [
   {
     year: "2026",
     venue: "UbiComp'25",
-    tag: "Productivity",
+    tag: "Personal Informatics",
     image: "assets/publication-thumbnails/p16.jpg",
     title: "TaskWise: Enhancing Cognitive Performance in Task Management through Interactive Detail Enrichment",
     authors: "Jiachen Du, Bingjie Gao, Shuzi Yin, Xinkai Zou, Wenjing Deng, and Xinyi Fu*",
