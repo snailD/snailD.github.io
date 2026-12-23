@@ -50,6 +50,16 @@ function renderPaperTags(value) {
     .join("");
 }
 
+function renderPaperAward(award) {
+  if (typeof award !== "string" || !award.trim()) return "";
+  return `<span class="paper-award">
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2v2a4 4 0 0 0 4 4m12-6h4v2a4 4 0 0 1-4 4M12 15v4m-4 2h8m-6-2h4"/>
+    </svg>
+    <span>${publicationTitleAttribute(award)}</span>
+  </span>`;
+}
+
 function yearStyle(year) {
   return colorStyle(yearColors[year] || ["#F1F3F5", "#495057"]);
 }
@@ -680,6 +690,7 @@ function renderPublications() {
           <p class="authors">${highlightAuthorName(paper.authors)}</p>
           <p class="paper-desc">${paper.meta}</p>
           <p class="paper-links">
+            ${renderPaperAward(paper.award)}
             <span class="venue">${paper.venue}</span>
             <span class="year-tag" ${yearStyle(paper.year)}>${paper.year}</span>
             ${renderPaperTags(paper.tag)}

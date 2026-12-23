@@ -500,6 +500,26 @@ p {
   margin: 0;
 }
 
+.paper-award {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 3px 9px;
+  border: 1px solid #e9c373;
+  border-radius: 12px;
+  background: #fff5d8;
+  color: #784600;
+  font-size: 0.8rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.paper-award svg {
+  flex: none;
+}
+
 .venue,
 .year-tag,
 .tag {
