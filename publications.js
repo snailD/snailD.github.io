@@ -97,7 +97,7 @@ const publications = [
 {
     year: "2026",
     venue: "IMWUT",
-    tag: ["Access","Personal Informatics"],
+    tag: "Personal Informatics",
     award: "Best Paper Award (Workshop)",
     image: "assets/publications/p59.jpg",
     title: "FolloTask: Bridging the Intention-Execution Gap through Agent-Mediated Contextualization",
