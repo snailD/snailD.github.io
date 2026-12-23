@@ -141,7 +141,7 @@ const publications = [
     tag: ["VR","Affective Computing"],
     image: "assets/publications/p55.jpg",
     title: "Wolfborn: Silent Emotional Catharsis and Empathy via Pseudo-Vocalized Embodiment",
-    authors: "Xingyu Zhou, He Zhang, Yu Han, Haichen Gao, Xinyi Fu, Shengdong Zhao",
+    authors: "Xingyu Zhou, He Zhang, Yu Han, Haichen Gao, Xinyi Fu*, Shengdong Zhao",
     meta: "Companion Publication of the 2026 ACM Designing Interactive Systems Conference, pp. 604–607.",
     doi: "https://doi.org/10.1145/3802974.3808033"
   },
@@ -502,7 +502,7 @@ const publications = [
     tag: "智能家居",
     image: "assets/publication-thumbnails/p36.jpg",
     title: "面向未来的智能家居前沿进展",
-    authors: "付心仪, 张鹤, 薛程, 孙童心",
+    authors: "付心仪*, 张鹤, 薛程, 孙童心",
     meta: "科技导报, 2023, 41(8):36-52.",
     doi: "https://doi.org/10.3981/j.issn.1000-7857.2023.08.004"
   },
@@ -572,7 +572,7 @@ const publications = [
     tag: ["Affective Computing","VR"],
     image: "assets/publication-thumbnails/p43.jpg",
     title: "Gesture based fear recognition using non-performance dataset from VR horror games",
-    authors: "Xinyi Fu, Cheng Xue, Qiuyi Yin, Yu Jiang, Ye Li, Yichen Cai and Weilin Sun",
+    authors: "Xinyi Fu*, Cheng Xue, Qiuyi Yin, Yu Jiang, Ye Li, Yichen Cai and Weilin Sun",
     meta: "2021 9th International Conference on Affective Computing and Intelligent Interaction.",
     doi: ""
   },
@@ -612,7 +612,7 @@ const publications = [
     tag: "Affective Computing",
     image: "assets/publication-thumbnails/p47.jpg",
     title: "基于姿态的情感计算综述",
-    authors: "付心仪, 薛程, 李希, 张玥泽, 蔡天阳",
+    authors: "付心仪*, 薛程, 李希, 张玥泽, 蔡天阳",
     meta: "计算机辅助设计与图形学学报, 2020, 32(07):1052-1061.",
     doi: ""
   },
