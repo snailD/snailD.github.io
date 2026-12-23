@@ -86,6 +86,17 @@ const publications = [
 {
     year: "2026",
     venue: "IMWUT",
+    tag: ["Smart Home","LLM"],
+    award: "Best Poster Award (Runner-up)",
+    image: "assets/publications/p60.jpg",
+    title: "PromptShield Home: Ambient Multimodal Prompt Injection Defense for Smart-Home Agents",
+    authors: "He Zhang, Feilong Li, Dingning Long, Yilin Cui, Peijun Zhang, Yuewen Zhang, Qianyao Xu, Xinyi Fu",
+    meta: "Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing, pp. 328–332.",
+    doi: "https://doi.org/10.1145/3798063.3837198"
+  },
+{
+    year: "2026",
+    venue: "IMWUT",
     tag: ["Access","Personal Informatics"],
     award: "Best Paper Award (Workshop)",
     image: "assets/publications/p59.jpg",
