@@ -90,7 +90,7 @@ const publications = [
     award: "Best Poster Award (Runner-up)",
     image: "assets/publications/p60.jpg",
     title: "PromptShield Home: Ambient Multimodal Prompt Injection Defense for Smart-Home Agents",
-    authors: "He Zhang, Feilong Li, Dingning Long, Yilin Cui, Peijun Zhang, Yuewen Zhang, Qianyao Xu, Xinyi Fu",
+    authors: "He Zhang, Feilong Li, Dingning Long, Yilin Cui, Peijun Zhang, Yuewen Zhang, Qianyao Xu, Xinyi Fu*",
     meta: "Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing, pp. 328–332.",
     doi: "https://doi.org/10.1145/3798063.3837198"
   },
@@ -101,7 +101,7 @@ const publications = [
     award: "Best Paper Award (Workshop)",
     image: "assets/publications/p59.jpg",
     title: "FolloTask: Bridging the Intention-Execution Gap through Agent-Mediated Contextualization",
-    authors: "Jiachen Du, Yujie Liu, Liwen He, Kangyu Yuan, Junwei Zhu, Runhua Zhang, Yuanhao Zhang, Xinyi Fu",
+    authors: "Jiachen Du, Yujie Liu, Liwen He, Kangyu Yuan, Junwei Zhu, Runhua Zhang, Yuanhao Zhang, Xinyi Fu*",
     meta: "Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing, pp. 1748–1754.",
     doi: "https://doi.org/10.1145/3798063.3842732"
   },
@@ -111,7 +111,7 @@ const publications = [
     tag: ["Older Adults","HCI"],
     image: "assets/publications/p58.jpg",
     title: "Cultivating Connections: A Tangible Tabletop Game for Older Adults' Social Engagement",
-    authors: "Yirui Zuo, Yaxin Zhu, Wen Chen, Ziqiang Yan, Jiachen Du, Longtao Gai, Xinyi Fu",
+    authors: "Yirui Zuo, Yaxin Zhu, Wen Chen, Ziqiang Yan, Jiachen Du, Longtao Gai, Xinyi Fu*",
     meta: "2026 IEEE Conference on Games (CoG), pp. 1-8.",
     doi: "https://doi.org/10.1109/CoG67430.2026.11778887"
   },
