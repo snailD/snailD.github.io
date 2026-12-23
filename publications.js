@@ -85,6 +85,16 @@ function publicationTitleAttribute(title) {
 const publications = [
 {
     year: "2026",
+    venue: "IMWUT",
+    tag: ["Access","Personal Informatics"],
+    image: "assets/publications/p59.jpg",
+    title: "FolloTask: Bridging the Intention-Execution Gap through Agent-Mediated Contextualization",
+    authors: "Jiachen Du, Yujie Liu, Liwen He, Kangyu Yuan, Junwei Zhu, Runhua Zhang, Yuanhao Zhang, Xinyi Fu",
+    meta: "Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing, pp. 1748–1754.",
+    doi: "https://doi.org/10.1145/3798063.3842732"
+  },
+{
+    year: "2026",
     venue: "2026 IEEE Conference on Games (CoG)",
     tag: ["Older Adults","HCI"],
     image: "assets/publications/p58.jpg",
