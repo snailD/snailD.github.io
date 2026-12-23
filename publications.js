@@ -368,6 +368,7 @@ const publications = [
     year: "2024",
     venue: "UbiComp'24",
     tag: "Pet AI",
+    award: "Best Poster Award",
     image: "assets/publication-thumbnails/p24.jpg",
     title: "DogChat: A Pet-centered Smart Collar Prototype based on Large Language Models and Wechat",
     authors: "Cheng Xue, Zonglin Zuo, Xinran Jiang, and Xinyi Fu*",
