@@ -87,6 +87,7 @@ const publications = [
     year: "2026",
     venue: "IMWUT",
     tag: ["Access","Personal Informatics"],
+    award: "Best Paper Award (Workshop)",
     image: "assets/publications/p59.jpg",
     title: "FolloTask: Bridging the Intention-Execution Gap through Agent-Mediated Contextualization",
     authors: "Jiachen Du, Yujie Liu, Liwen He, Kangyu Yuan, Junwei Zhu, Runhua Zhang, Yuanhao Zhang, Xinyi Fu",
