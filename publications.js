@@ -7,11 +7,11 @@ const placeholder = {
 
 const publicationAssetVersion = "thumbs-20260526-7";
 const selectedPublicationTitles = [
-  "Restoring Dunhuang Murals: Crafting Cultural Heritage Preservation Knowledge into Immersive Virtual Reality Experience Design",
-  "RestoreVR: Generating Embodied Knowledge and Situated Experience of Dunhuang Mural Conservation via Interactive Virtual Reality",
-  "Emerging Computing Technology for Digital Culture Heritage Preservation and Inheritance: A Literature Review",
-  "Who Should Hold Control? Rethinking Empowerment in Home Automation among Cohabitants through the Lens of Co-Design",
-  "VRMN-bD: A Multi-modal Natural Behavior Dataset of Immersive Human Fear Responses in VR Stand-up Interactive Games"
+  "VR Calm Plus: Coupling a Squeezable Tangible Interaction with Immersive VR for Stress Regulation",
+  "POIROT: Investigating Direct Tangible vs. Digitally Mediated Interaction and Attitude Moderation in Multi-party Murder Mystery Games",
+  "Understanding Fear Responses and Coping Mechanisms in VR Horror Gaming",
+  "VRMN-bD: A Multi-modal Natural Behavior Dataset of Immersive Human Fear Responses in VR Stand-up Interactive Games",
+  "Embedding activity theory in user-centred design for emotion-aware interactive systems"
 ];
 const tagColors = [
   ["HCI", "#E8F3FF", "#23527C"],
